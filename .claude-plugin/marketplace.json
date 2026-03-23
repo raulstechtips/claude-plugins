@@ -1,0 +1,23 @@
+{
+  "name": "raulstechtips-plugins",
+  "owner": {
+    "name": "Raul Chakraborty",
+    "url": "https://github.com/raulstechtips"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by raulstechtips",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sdlc",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/raulstechtips/sdlc-plugin-for-claude-code.git",
+        "path": ".claude/plugins/sdlc"
+      },
+      "description": "Structured SDLC management via GitHub Issues and git-versioned artifacts",
+      "version": "0.3.0"
+    }
+  ]
+}
